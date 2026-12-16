@@ -5,14 +5,26 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Сложно сосредоточиться</title>
+    <meta name="color-scheme" content="dark light" />
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
     <header class="header decorated-zone">
-      <nav class="header__theme-menu">
+      <span class="header__rec" aria-hidden="true">REC</span>
+      <nav class="header__theme-menu" aria-label="Цветовая тема">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
             <button
+              type="button"
               class="header__theme-menu-button header__theme-menu-button_type_light"
             >
               День
@@ -20,6 +32,7 @@
           </li>
           <li class="header__theme-menu-item">
             <button
+              type="button"
               class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto"
               disabled
             >
@@ -28,6 +41,7 @@
           </li>
           <li class="header__theme-menu-item">
             <button
+              type="button"
               class="header__theme-menu-button header__theme-menu-button_type_dark"
             >
               Неон
@@ -35,6 +49,85 @@
           </li>
         </ul>
       </nav>
+      <h1 class="page-title header__title">no focus</h1>
+      <p class="header__description title-decor">
+        Что делать, когда не можешь делать ничего<br />
+        Или почему нам так сложно сконцентрироваться, особенно когда очень надо
+      </p>
     </header>
+    <main class="content">
+      <section class="section section_type_intro">
+        <h2 class="section__title">Почему сосредоточиться так сложно</h2>
+        <div class="section__articles">
+          <article class="article">
+            <h3 class="article__title title-decor">Многозадачность</h3>
+            <p>Когда задач много, хочется взяться за все сразу. Но при каждом переключении мозгу приходится заново вспоминать, на чём мы остановились. В итоге даже простая работа занимает больше времени.</p>
+          </article>
+          <article class="article">
+            <h3 class="article__title title-decor">Дофамин</h3>
+            <p>Новые сообщения и короткие видео дают быстрое ощущение награды. У сложной задачи результат появится позже, поэтому начать её труднее. Уберите уведомления, чтобы у работы было меньше конкурентов за внимание.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section_type_causes">
+        <h2 class="section__title">Что снижает концентрацию внимания?</h2>
+        <div class="section__articles">
+          <article class="article">
+            <h3 class="article__title title-decor">Многозадачность</h3>
+            <p>Чем чаще мы переключаемся между вкладками и делами, тем труднее удержать ход мысли. Запишите мелкие задачи и вернитесь к ним после основной.</p>
+          </article>
+          <article class="article">
+            <h3 class="article__title title-decor">Еда</h3>
+            <p>Сложно сосредоточиться, если давно не ели или хочется пить. Сделайте паузу на обед и поставьте воду рядом с рабочим местом.</p>
+          </article>
+          <article class="article">
+            <h3 class="article__title title-decor">Гаджеты</h3>
+            <p>Вибрация телефона легко сбивает с мысли. Отключите лишние уведомления и отложите телефон на время работы.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section_type_tips">
+        <h2 class="section__title">Как концентрироваться лучше, чем золотая рыбка</h2>
+        <div class="section__articles">
+          <h3 class="article__title title-decor">5 простых (на самом деле не очень) советов</h3>
+          <article class="article">
+            <h4 class="article__title article__title_weight_normal title-decor">Представьте небо и облака</h4>
+            <p>Когда отвлекающая мысль возникнет, представьте её облаком. Дайте ей пройти и вернитесь к текущему шагу задачи.</p>
+          </article>
+          <article class="article">
+            <h4 class="article__title article__title_weight_normal title-decor">Включите музыку</h4>
+            <p>Если разговоры вокруг мешают, попробуйте знакомую музыку без слов. Проверьте, получается ли с ней читать и писать так же внимательно, как в тишине.</p>
+          </article>
+          <article class="article">
+            <h4 class="article__title article__title_weight_normal title-decor">Прогуляйтесь</h4>
+            <p>Пройдитесь без телефона. После перерыва проще посмотреть на задачу свежим взглядом и решить, с чего продолжить.</p>
+          </article>
+          <article class="article">
+            <h4 class="article__title article__title_weight_normal title-decor">Хорошо ешьте</h4>
+            <p>Планируйте обед заранее, особенно в дни, когда предстоит вдумчивая работа.</p>
+          </article>
+          <article class="article">
+            <h4 class="article__title article__title_weight_normal title-decor">Читайте</h4>
+            <p>Выберите текст, который вам интересен, и выделите на него немного времени без других дел. Можно начать с нескольких страниц.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery">
+        <h2 class="article__title title-decor">А можно в картинках?</h2>
+        <div class="gallery__images">
+          <img class="gallery__image gallery__image_type_sunset" src="./images/sunset.png" alt="Закат над морем" loading="lazy" />
+          <img class="gallery__image gallery__image_type_ice-cream" src="./images/ice-cream.png" alt="Мороженое на тарелке" loading="lazy" />
+          <img class="gallery__image gallery__image_type_tape" src="./images/tape.png" alt="Аудиокассета" loading="lazy" />
+          <img class="gallery__image" src="./images/books.png" alt="Стопка книг" loading="lazy" />
+          <img class="gallery__image gallery__image_type_street" src="./images/street.png" alt="Домики на улице" loading="lazy" />
+        </div>
+      </section>
+    </main>
+    <footer class="footer decorated-zone">
+      <p class="page-title footer__title">focus</p>
+    </footer>
   </body>
 </html>
